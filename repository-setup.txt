@@ -1,0 +1,8 @@
+mkdir my-first-git-project
+cd my-first-git-project
+git init
+echo "# My First Git Project" > README.md
+echo "This is my first Git repository!" >> README.md
+git status
+git add README.md
+git commit -m "Initial commit"

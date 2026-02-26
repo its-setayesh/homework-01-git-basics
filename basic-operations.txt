@@ -1,0 +1,5 @@
+git add README.md
+git commit -m "Add features section"
+git log --oneline
+git diff
+git status
